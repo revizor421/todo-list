@@ -1,6 +1,8 @@
 # Ритм — список задач
 
 Настольное приложение на Python, PyQt6 и SQLite. Код и отчёты по учебной практике хранятся в этом репозитории.
+[Версия для Android](mobile/README.md) · [Скачать APK](https://github.com/revizor421/todo-list/raw/refs/heads/main/mobile/demo/Ritm.apk) · [Отчёт по ПК 1.6](reports/2026-12-22-android.md)
+
 
 ![Главное окно с демонстрационными задачами](Ritm.png)
 

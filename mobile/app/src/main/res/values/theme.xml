@@ -1,0 +1,13 @@
+<resources>
+    <style name="RitmTheme" parent="@android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:colorAccent">#087967</item>
+        <item name="android:colorPrimary">#087967</item>
+        <item name="android:statusBarColor">#f5f8f9</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowBackground">#f5f8f9</item>
+        <item name="android:alertDialogTheme">@style/RitmDialog</item>
+    </style>
+    <style name="RitmDialog" parent="@android:style/Theme.Material.Light.Dialog.Alert">
+        <item name="android:colorAccent">#087967</item>
+    </style>
+</resources>
